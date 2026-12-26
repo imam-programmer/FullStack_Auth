@@ -25,7 +25,7 @@ A responsive and modern authentication application built with React.js and Vite,
 
 **Frontend:** Coming Soon
 
-**Backend API:** https://auth-backend-en87-g1m0dmubu-md-imam-hassan-chowdhury-s-projects.vercel.app
+**Backend API:** https://auth-backend-en87.vercel.app
 
 ## 👨‍💻 Author
 
